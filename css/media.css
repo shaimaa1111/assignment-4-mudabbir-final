@@ -1,0 +1,147 @@
+/* !-----medium------- */
+@media screen and (min-width:640px) {
+
+    /* ^-----hero section */
+    .hero-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-status {
+        order: 1;
+        flex-basis: 35%;
+    }
+
+    .status-content {
+        width: fit-content;
+        padding: 2px 8px 4px;
+    }
+
+    .hero-user {
+        gap: 15px;
+        margin-inline-start: auto;
+    }
+
+    .user-image {
+        order: 2;
+        width: 130px;
+        padding: 8px 12px;
+    }
+
+    .user-image img {
+        width: 40px;
+    }
+
+    .user-image p {
+        display: block;
+    }
+
+    .user-image .text-gray {
+        display: none;
+    }
+
+    /* ^----user info section */
+}
+
+
+/* !-----large------- */
+@media screen and (min-width:767px) {
+    .nav-bar {
+        display: inline-block;
+        position: sticky;
+        top: 0;
+        align-self: start;
+        height: 100vh;
+    }
+
+    .page {
+        flex-basis: 90%;
+
+    }
+
+    .page-content {
+        grid-row: 300px;
+
+        /* ^----hero section */
+        .hero-title h1 {
+            font-size: 36px;
+        }
+
+        .hero-title span {
+            font-size: 14px;
+        }
+
+        .hero-status span {
+            font-size: 14px;
+        }
+
+        .user-image .text-gray {
+            display: block;
+        }
+
+        /* ^----user info section */
+        .user-money-info {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+        .money-info-cards {
+            flex-basis: 32%;
+        }
+
+        .money-info-cards p {
+            font-size: 24px;
+        }
+    }
+
+
+
+    /* !grid area */
+    .page-grid {
+        grid-template-columns: repeat(2, 50%);
+        grid-template-areas:
+            "activities incexp"
+            "trans trans"
+            "bills sum"
+            "budget payment";
+        column-gap: 15px;
+    }
+
+
+}
+
+/* !-----extra large------- */
+@media screen and (min-width:1024px) {
+    /* !grid area */
+
+    .page-grid {
+        grid-template-columns: repeat(3, 33.33%);
+        grid-template-areas:
+            "activities trans trans"
+            "bills trans trans"
+            "budget incexp payment"
+            "budget sum payment";
+        column-gap: 15px;
+    }
+}
+
+/* !-----xxl------- */
+@media screen and (min-width:1280px) {
+    .nav-bar {
+        display: none;
+    }
+
+    .nav-bar2 {
+        display: inline-block;
+        position: sticky;
+        top: 0;
+        align-self: start;
+        height: 100vh;
+        flex-basis: 15%;
+    }
+
+    .page {
+        flex-basis: 85%;
+    }
+
+}
